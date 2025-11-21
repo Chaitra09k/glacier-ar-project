@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Melting Glacier AR</title>
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+  <style>
+    body { text-align: center; font-family: Arial; }
+    model-viewer { width: 100%; height: 500px; }
+  </style>
+</head>
+<body>
+  <h2>Melting Glacier AR Experience 🌍❄️</h2>
+  
+  <model-viewer src="glacier.glb" ar ar-modes="webxr scene-viewer quick-look"
+    camera-controls auto-rotate environment-image="neutral" ios-src="glacier.usdz">
+  </model-viewer>
+
+  <p>Tap the AR icon on your phone to view the glacier model in augmented reality!</p>
+</body>
+</html>
